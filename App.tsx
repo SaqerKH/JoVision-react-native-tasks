@@ -7,6 +7,7 @@ import Task20 from './Tasks/Task20';
 import Task21 from './Tasks/Task21';
 import Task22 from './Tasks/Task22';
 import Task23 from './Tasks/Task23'
+import Task24 from './Tasks/Task24'
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
       //<Task20/>
       //<Task21 />
       // <Task22/>
-      <Task23 />
+      //<Task23 />
+      <Task24 />
       );
 }
