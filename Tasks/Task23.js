@@ -1,6 +1,7 @@
 import React, { Component } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text } from 'react-native';
 import MyClassPage from '../Components/MyClassComponent_Task23';
+import { styles } from '../Styles/styles';
 
 export default class Task23 extends Component {
   constructor(props) {
@@ -15,8 +16,8 @@ export default class Task23 extends Component {
 
   render() {
     return (
-      <View style={styles.container}>
-        <Text style={styles.parentText}>
+      <View style={styles.screen}>
+        <Text style={styles.heading}>
           {this.state.text === '' ? 'Start typing below...' : this.state.text}
         </Text>
 
@@ -25,18 +26,3 @@ export default class Task23 extends Component {
     );
   }
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#1F1E2E',
-  },
-  parentText: {
-    color: '#fff',
-    fontSize: 22,
-    fontWeight: 'bold',
-    marginBottom: 10,
-  },
-});

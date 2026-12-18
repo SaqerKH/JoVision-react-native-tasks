@@ -1,7 +1,8 @@
 import React, { Component } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text } from 'react-native';
 import MyFunctionalComponent_Task16 from '../Components/MyFunctionalComponent_Task16'
 import MyClassPage from '../Components/MyClassComponent_Task20';
+import { styles } from '../Styles/styles';
 
 export default class Task20 extends Component {
   constructor(props) {
@@ -16,7 +17,7 @@ export default class Task20 extends Component {
 
   render() {
     return (
-      <View style={styles.container}>
+      <View style={styles.screen}>
         <MyFunctionalComponent_Task16
           onPress={this.togglePage}
           title = {<Text style={styles.buttonText}>
@@ -29,12 +30,3 @@ export default class Task20 extends Component {
     );
   }
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#1F1E2E',
-  },
-});

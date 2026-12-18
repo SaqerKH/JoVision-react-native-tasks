@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { View, Text, Image, Alert, StyleSheet } from 'react-native';
+import { View, Text, Image, Alert } from 'react-native';
 import MyFunctionalComponent_Task16 from '../Components/MyFunctionalComponent_Task16';
+import { styles } from '../Styles/styles';
 
 const images = [
   require('../Resource/image1.jpg'),
@@ -25,9 +26,9 @@ const Task27 = () => {
   };
 
   return (
-    <View style={styles.container}>
-      <Image source={images[selected]} style={styles.image} resizeMode='center' />
-      <Text style={styles.caption}>Image {selected + 1}</Text>
+    <View style={styles.screen}>
+      <Image source={images[selected]} style={styles.imageLarge} resizeMode='center' />
+      <Text style={styles.bodyText}>Image {selected + 1}</Text>
 
       <MyFunctionalComponent_Task16
         onPress={chooseImage}
@@ -38,22 +39,3 @@ const Task27 = () => {
 };
 
 export default Task27;
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#1F1E2E',
-  },
-  image: {
-    width: 300,
-    height: 200,
-    borderRadius: 16,
-  },
-  caption: {
-    color: '#fff',
-    fontSize: 18,
-    marginTop: 12,
-  },
-});

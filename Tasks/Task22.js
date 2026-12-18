@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text } from 'react-native';
 import MyFunctionPage from '../Components/MyFunctionalComponent_Task22';
+import { styles } from '../Styles/styles';
 
 const Task22 = () => {
   const [text, setText] = useState('');
 
   return (
-    <View style={styles.container}>
-      <Text style={styles.parentText}>
+    <View style={styles.screen}>
+      <Text style={styles.heading}>
         {text === '' ? 'Start typing below...' : text}
       </Text>
 
@@ -17,18 +18,3 @@ const Task22 = () => {
 };
 
 export default Task22;
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#1F1E2E',
-  },
-  parentText: {
-    color: '#fff',
-    fontSize: 22,
-    fontWeight: 'bold',
-    marginBottom: 10,
-  },
-});

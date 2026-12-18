@@ -1,5 +1,6 @@
 import React, { Component } from 'react';
-import { View, Text, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, Text, ActivityIndicator } from 'react-native';
+import { styles } from '../Styles/styles';
 
 export default class MyClassComponent_Task18 extends Component {
   constructor(props) {
@@ -21,27 +22,16 @@ export default class MyClassComponent_Task18 extends Component {
 
   render() {
     return (
-      <View style={styles.container}>
+      <View style={styles.screen}>
         {this.state.isLoading ? (
           <>
             <ActivityIndicator size="large" color="#6C63FF" />
-            <Text style={styles.loadingText}>Loading...</Text>
+            <Text style={styles.mutedText}>Loading...</Text>
           </>
         ) : (
-          <Text style={styles.name}>Saqer</Text>
+          <Text style={styles.heading}>Saqer</Text>
         )}
       </View>
     );
   }
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    backgroundColor: '#1F1E2E',
-  },
-  loadingText: { marginTop: 12, color: '#ffffff99', fontSize: 16 },
-  name: { color: '#fff', fontSize: 24, fontWeight: 'bold' },
-});
