@@ -162,4 +162,43 @@ export const styles = StyleSheet.create({
       backgroundColor: '#000',
       marginBottom: 20
     },
+   posterImage: {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        width: '100%',
+        height: '100%',
+      },
+      videoBox: {
+        width: '100%',
+        aspectRatio: 16 / 9,
+        backgroundColor: '#000',
+        marginBottom: 20,
+        },
+      videoFill: {
+        width: '100%',
+        height: '100%',
+        },
+      tapZone: {
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        justifyContent: 'center',
+        alignItems: 'center',
+        },
+      playIndicator: {
+        width: 72,
+        height: 72,
+        borderRadius: 36,
+        backgroundColor: 'rgba(0, 0, 0, 0.55)',
+        justifyContent: 'center',
+        alignItems: 'center',
+        },
+      playIndicatorIcon: {
+        color: '#fff',
+        fontSize: 28,
+        fontWeight: 'bold',
+      },
 });
