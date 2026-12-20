@@ -21,6 +21,7 @@ import Task30 from './Tasks/Task30'
 import Task31 from './Tasks/Task31'
 import Task32 from './Tasks/Task32'
 import Task33 from './Tasks/Task33'
+import Task34 from './Tasks/Task34'
 import { styles } from './Styles/styles';
 
 export default function App() {
@@ -43,8 +44,9 @@ export default function App() {
         <Task29  />
         <Task30  />
         <Task31  />
-        <Task32  />*/}
-        <Task33 />
+        <Task32  />
+        <Task33 />*/}
+        <Task34 />
       </SafeAreaView>
     </SafeAreaProvider>
       );

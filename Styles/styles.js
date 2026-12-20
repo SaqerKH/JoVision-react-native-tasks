@@ -201,4 +201,9 @@ export const styles = StyleSheet.create({
         fontSize: 28,
         fontWeight: 'bold',
       },
+      clockTime: {
+        color: colors.white,
+        fontSize: 40,
+        fontWeight: 'bold',
+      },
 });
