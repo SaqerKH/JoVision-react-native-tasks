@@ -206,4 +206,19 @@ export const styles = StyleSheet.create({
         fontSize: 40,
         fontWeight: 'bold',
       },
+  inputLabel: {
+    color: colors.muted,
+    fontSize: 14,
+    marginTop: 14,
+    alignSelf: 'flex-start',
+  },
+  inputTight: {
+    marginTop: 6,
+  },
+  statusText: {
+    color: colors.muted,
+    fontSize: 14,
+    marginTop: 12,
+    textAlign: 'center',
+  },
 });
