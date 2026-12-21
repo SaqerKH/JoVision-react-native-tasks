@@ -244,4 +244,12 @@ export const styles = StyleSheet.create({
     color: colors.muted,
     fontVariant: ['tabular-nums'],
   },
+  centeredScrollContent: {
+    alignItems: 'center',
+    paddingTop: 8,
+    paddingBottom: 40,
+  },
+  cardSpaced: {
+    marginBottom: 16,
+  },
 });
