@@ -221,4 +221,27 @@ export const styles = StyleSheet.create({
     marginTop: 12,
     textAlign: 'center',
   },
+  page: {
+    flex: 1,
+    backgroundColor: colors.background,
+  },
+  scroll: {
+    flex: 1,
+  },
+  scrollContent: {
+    paddingHorizontal: 20,
+    paddingTop: 8,
+    paddingBottom: 40,
+  },
+  listRow: {
+    color: colors.white,
+    fontSize: 16,
+    paddingVertical: 12,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: '#ffffff1a',
+  },
+  rowNumber: {
+    color: colors.muted,
+    fontVariant: ['tabular-nums'],
+  },
 });
