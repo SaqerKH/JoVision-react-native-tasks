@@ -252,4 +252,16 @@ export const styles = StyleSheet.create({
   cardSpaced: {
     marginBottom: 16,
   },
+  tabIconCircle: {
+    width: 26,
+    height: 26,
+    borderRadius: 13,
+    borderWidth: 2,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  tabIconText: {
+    fontSize: 13,
+    fontWeight: 'bold',
+  },
 });

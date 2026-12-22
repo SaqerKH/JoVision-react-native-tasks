@@ -28,6 +28,7 @@ import Task37 from './Tasks/Task37'
 import Task38 from './Tasks/Task38'
 import Task39 from './Tasks/Task39';
 import Task40 from './Tasks/Task40';
+import Task41 from './Tasks/Task41';
 import { styles } from './Styles/styles';
 
 export default function App() {
@@ -38,27 +39,28 @@ export default function App() {
         <Task17 />
         <Task18 />
         <Task19 />
-        <Task20/>
+        <Task20 />
         <Task21 />
-        <Task22/>
+        <Task22 />
         <Task23 />
         <Task24 />
         <Task25 />
-        <Task26  />
-        <Task27  />
-        <Task28  />
-        <Task29  />
-        <Task30  />
-        <Task31  />
-        <Task32  />
+        <Task26 />
+        <Task27 />
+        <Task28 />
+        <Task29 />
+        <Task30 />
+        <Task31 />
+        <Task32 />
         <Task33 />
         <Task34 />
         <Task35 />
         <Task36 />
         <Task37 />
         <Task38 />
-        <Task39 />*/}
-        <Task40 />
+        <Task39 />
+        <Task40 />*/}
+        <Task41 />
       </SafeAreaView>
     </SafeAreaProvider>
       );
