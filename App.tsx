@@ -1,4 +1,5 @@
 import React from 'react';
+import { View } from 'react-native';
 import {
   SafeAreaProvider,
   SafeAreaView
@@ -29,10 +30,12 @@ import Task38 from './Tasks/Task38'
 import Task39 from './Tasks/Task39';
 import Task40 from './Tasks/Task40';
 import Task41 from './Tasks/Task41';
+import Task42 from './Tasks/Task42';
 import { styles } from './Styles/styles';
 
 export default function App() {
   return (
+
     <SafeAreaProvider>
       <SafeAreaView style={styles.safeArea}>
         {/*<Task16 />
@@ -59,8 +62,9 @@ export default function App() {
         <Task37 />
         <Task38 />
         <Task39 />
-        <Task40 />*/}
-        <Task41 />
+        <Task40 />
+        <Task41 />*/}
+        <Task42 />
       </SafeAreaView>
     </SafeAreaProvider>
       );
